@@ -1,0 +1,13 @@
+{
+  "offerId": "offer-1",
+  "requestId": "req-1",
+  "requestedOfferId": "offer-1",
+  "provider": "node-a",
+  "consumer": "node-b",
+  "offeredKind": "storage",
+  "requestedKind": "storage",
+  "offeredUnits": 100,
+  "requestedUnits": 40,
+  "offerValidUntil": 180,
+  "now": 100
+}

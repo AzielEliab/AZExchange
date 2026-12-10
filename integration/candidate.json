@@ -1,0 +1,10 @@
+{
+  "slug": "azexchange",
+  "name": "AZExchange",
+  "status": "not_registered",
+  "op": "preview-match",
+  "mode": "read_only_preview",
+  "source": "review_required",
+  "worker": null,
+  "suggested_bucket": "plain"
+}
