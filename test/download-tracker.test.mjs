@@ -168,7 +168,7 @@ describe("download tracker routes", () => {
     assert.match(toml, /name = "azexchange-download-tracker"/);
     assert.match(toml, /workers_dev = true/);
     assert.match(toml, /account_id = "ac575a9b822bea2bed97d0ab73aed238"/);
-    assert.match(toml, /\[\[kv_namespaces\]\]\nbinding = "DOWNLOADS"\nid = "00000000000000000000000000000000"/);
+    assert.match(toml, /\[\[kv_namespaces\]\]\nbinding = "DOWNLOADS"\nid = "f307c8bddb634ef2af635f81ac4e5ecb"/);
 
     const env = makeEnv();
     const res = await call("/download", {}, env);
