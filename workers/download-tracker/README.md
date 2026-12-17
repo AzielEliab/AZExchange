@@ -12,7 +12,7 @@ The archive is the advisory preview starter. This Worker does not run `preview-m
 
 ## Count
 
-KV binding `DOWNLOADS`. Create a new namespace titled `AZEXCHANGE_DOWNLOADS` and replace the placeholder id in `wrangler.toml` before deploy. The checked-in id is the all-zero placeholder `00000000000000000000000000000000`. Do not reuse another product's namespace id.
+KV binding `DOWNLOADS`. The namespace titled `AZEXCHANGE_DOWNLOADS` is bound to the live id `f307c8bddb634ef2af635f81ac4e5ecb`. Do not reuse another product's namespace id.
 
 Key layout: `azexchange|owner|repo|branch|fork`.
 
