@@ -1,0 +1,42 @@
+name = "azexchange-download-tracker"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+workers_dev = true
+account_id = "ac575a9b822bea2bed97d0ab73aed238"
+upload_source_maps = true
+
+# Placeholder id. Before deploy, create a NEW KV namespace titled
+# AZEXCHANGE_DOWNLOADS and replace this id. Do not reuse another product's
+# namespace id. The all-zero id is not a real namespace. Local tests simulate
+# DOWNLOADS and do not need a live id. This repository does not deploy.
+# The tracker is not LIVE.
+[[kv_namespaces]]
+binding = "DOWNLOADS"
+id = "00000000000000000000000000000000"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/", "/about", "/download", "/download/*", "/stats", "/event", "/go", "/count", "/install.sh", "/v1", "/v1/*", "/openapi.json", "/mcp", "/mcp/", "/cite.json", "/sitemap.xml", "/robots.txt", "/llms.txt", "/ai.txt"]
+
+[vars]
+AZIEL_RUNTIME_ORIGIN = "https://aziel-runtime.vibelock.workers.dev"
+
+# Optional on deploy: service binding to the existing aziel-runtime Worker.
+# The proxy falls back to fetch(AZIEL_RUNTIME_ORIGIN) when the binding is absent.
+# This block does not create that Worker. GET /v1/mesh/* never enables mesh.
+# /v1 and /mcp do not increment.
+[[services]]
+binding = "AZIEL_RUNTIME"
+service = "aziel-runtime"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
